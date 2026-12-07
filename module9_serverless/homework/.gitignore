@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+hair_classifier_v1.onnx
+hair_classifier_v1.onnx.data
+sample.jpeg
